@@ -4,6 +4,8 @@
 
 I started with a problem in my kitchen. If I finish mixing late, the recipe on paper still tells me to shape the dough at the original time. I wanted a plan that moved with me.
 
+[![Public case study preview](preview.png)](https://yuvrajriyar.vercel.app/projects/pizza-command-centre)
+
 ## A 30-minute delay
 
 | Step | Planned | After logging the actual start |
